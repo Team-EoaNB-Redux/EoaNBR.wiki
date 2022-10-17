@@ -24,9 +24,9 @@
 |  |  | Tyrolean | culture_tyrolean |  |  |
 |  | Low German |  | culture_group_germanic_low | North German Confederation |  |
 |  |  | Hessian | culture_hessian |  |  |
-|  |  | Holsteinish | culture_holstien |  |  |
-|  |  | Lower-Saxon | culture_lower_saxon |  |  |
-|  |  | Luxembourgish | culture_luxembourgish |  |  |
+|  |  | Holsteinish | culture_holstien | HOL |  |
+|  |  | Lower-Saxon | culture_lower_saxon | SAX |  |
+|  |  | Luxembourgish | culture_luxembourgish | LUX |  |
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
