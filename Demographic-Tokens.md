@@ -38,40 +38,46 @@
 |  |  | Frisian | culture_frisian | HOL |  |
 |  |  | Limburgish | culture_limburgish | HOL |  |
 |  | Brittanic |  | culture_group_germanic_brittanic | Great Britian and Ireland |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
+|  |  | Irish | culture_irish | ULS |  |
+|  |  | Midlands English | culture_midland_english | ENG |  |
+|  |  | Northern English | culture_northern_english | ENG |  |
+|  |  | Scottish | culture_scottish | SCO |  |
+|  |  | Southern English | culture_southern_english | ENG |  |
+|  |  | Ulster Scottish | culture_ulster_scottish | ULS |  |
+|  | Outer Gemanic |  | culture_group_germanic_outer |  |  |
+|  |  | Amero-Deutsch | culture_amero_german | GRL |  |
+|  |  | Amish | culture_amish | GRL |  |
+|  |  | Baltic-German | culture_baltic_german | PRS |  |
+|  |  | Bukovinian-German | culture_bukovinian_german | GLM |  |
+|  |  | Crimean-German | culture_crimean_german | UKR |  |
+|  |  | Volga-German | culture_volga_german | SMA |  |
+|  | Brittanic Colonial | culture_group_germanic_brittanic_colonial |  |  |  |
+|  |  | Australian | culture_australian | AST |  |
+|  |  | Californian | culture_californian | CAL |  |
+|  |  | Canadian | culture_canadian | CAN |  |
+|  |  | Cape | culture_cape | SAF |  |
+|  |  | Dixie | culture_dixie | CSA |  |
+|  |  | Midwesterner | culture_midwesterner | GRL |  |
+|  |  | New Zealander | culture_new_zealander |  |  |
+|  |  | New Yorker | culture_new_yorker | MHC |  |
+|  |  | Pioneer | culture_pioneer | ORE |  |
+|  |  | Texan | culture_texan | TEX |  |
+|  |  | Utahn | culture_utahn | UTA |  |
+|  |  | Yankee | culture_yankee | USA |  |
+|  | Other Colonial |  | culture_group_germanic_other_colonial |  |  |
+|  |  | Afrikaan | culture_afrikaan | TRV |  |
+|  |  | Batavian | culture_batavian | INS |  |
+
+# Baltic
+| Family | Group | Culture | Token | Tag/Formable | Icon |
+| ----- | ----- | ----- | ----- | ----- | ----- |
+| Baltic |  |  | culture_family_baltic | United Baltic Duchy |  |
+|  | Eastern |  | culture_group_baltic_eastern |  |  |
+|  |  | Latvian | culture_latvian | LAT |  |
+|  |  | Lithuanian | culture_lithuanian | LIT |  |
+|  | Colonial |  | culture_group_baltic_colonial |  |  |
+
+# Celtic
+| Family | Group | Culture | Token | Tag/Formable | Icon |
+| ----- | ----- | ----- | ----- | ----- | ----- |
 |  |  |  |  |  |  |
