@@ -51,7 +51,7 @@
 |  |  | Bukovinian-German | culture_bukovinian_german | GLM |  |
 |  |  | Crimean-German | culture_crimean_german | UKR |  |
 |  |  | Volga-German | culture_volga_german | SMA |  |
-|  | Brittanic Colonial | culture_group_germanic_brittanic_colonial |  |  |  |
+|  | Brittanic Colonial |  | culture_group_germanic_brittanic_colonial |  |  |
 |  |  | Australian | culture_australian | AST |  |
 |  |  | Californian | culture_californian | CAL |  |
 |  |  | Canadian | culture_canadian | CAN |  |
@@ -64,7 +64,7 @@
 |  |  | Texan | culture_texan | TEX |  |
 |  |  | Utahn | culture_utahn | UTA |  |
 |  |  | Yankee | culture_yankee | USA |  |
-|  | Other Colonial |  | culture_group_germanic_other_colonial |  |  |
+|  | Other Colonial |  | culture_group_germanic_other_colonial  |  |  |
 |  |  | Afrikaan | culture_afrikaan | TRV |  |
 |  |  | Batavian | culture_batavian | INS |  |
 
@@ -80,4 +80,69 @@
 # Celtic
 | Family | Group | Culture | Token | Tag/Formable | Icon |
 | ----- | ----- | ----- | ----- | ----- | ----- |
+| Celtic |  |  | culture_family_celtic |  |  |
+|  | Brittanic |  | culture_group_celtic_brittanic |  |  |
+|  |  | Breton | culture_breton | BRI |  |
+|  |  | Cornish | culture_cornish | WLS |  |
+|  |  | Gaelic Irish | culture_gaelic_irish | IRE |  |
+|  |  | Gaelic Scottish | culture_gaelic_scottish | WLS |  |
+|  |  | Manx | culture_manx | WLS |  |
+|  |  | Welsh | culture_welsh | WLS |  |
+|  | Colonial |  | culture_group_celtic_colonial |  |  |
+
+# Basque
+| Family | Group | Culture | Token | Tag/Formable | Icon |
+| ----- | ----- | ----- | ----- | ----- | ----- |
+| Basque |  |  | culture_family_basque |  |  |
+|  | Basque |  | culture_group_basque_basque |  |  |
+|  |  | basque | culture_basque | BAS |  |
+|  | Colonial |  | culture_group_basque_colonial |  |  |
+
+# Romance
+| Family | Group | Culture | Token | Tag/Formable | Icon |
+| ----- | ----- | ----- | ----- | ----- | ----- |
+| Romance |  |  | culture_family_romance |  |  |
+|  | Portuguese |  | culture_group_romance_portuguese |  |  |
+|  |  | Alentejan | culture_alentejan | POR |  |
+|  |  | Azorean | culture_azorean | POR |  |
+|  |  | Beirao* | culture_beirao | POR |  |
+|  |  | Galician | culture_galician | GAL |  |
+|  |  | Nortenho | culture_nortenho | POR |  |
+|  | Spanish |  | culture_group_romance_spanish |  |  |
+|  |  | Andalusian | culture_andalusian | ADU |  |
+|  |  | Andorran | culture_andorran | ADR |  |
+|  |  | Aragonese | culture_aragonese | CAT |  |
+|  |  | Asturian | culture_asturian | ASR |  |
+|  |  | Baleric | culture_baleric | CAT |  |
+|  |  | Canarian | culture_canarian | ADU |  |
+|  |  | Cantabrian | culture_cantabrian | ASR |  |
+|  |  | Castillian | culture_castillian | SPR |  |
+|  |  | Catalan | culture_catalan | CAT |  |
+|  |  | Valencian | culture_valencian | CAT |  |
+|  | French |  | culture_group_romance_french |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
 |  |  |  |  |  |  |
