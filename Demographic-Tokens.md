@@ -32,12 +32,12 @@
 |  |  | Saxon | culture_saxon | SAX |  |
 |  |  | Silesian | culture_silesian | AUS |  |
 |  |  | Westphalian | culture_westphalian | AUS |  |
-|  | Dutch |  | culture_group_germanic_dutch | Northern Benelux |  |
+|  | Dutch |  | culture_group_germanic_dutch |  |  |
 |  |  | Dutch | culture_dutch | HOL |  |
 |  |  | Flemish | culture_flemish | BEL |  |
 |  |  | Frisian | culture_frisian | HOL |  |
 |  |  | Limburgish | culture_limburgish | HOL |  |
-|  | Brittanic |  | culture_group_germanic_brittanic | Great Britian and Ireland |  |
+|  | Brittanic |  | culture_group_germanic_brittanic |  |  |
 |  |  | Irish | culture_irish | ULS |  |
 |  |  | Midlands English | culture_midland_english | ENG |  |
 |  |  | Northern English | culture_northern_english | ENG |  |
