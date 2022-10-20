@@ -69,7 +69,7 @@
 |  |  | Batavian | culture_batavian | INS |  |
 
 ## Baltic
-| Family | Group | Culture | Token | Tag/Formable | Icon |
+| Culture Family | Culture Group | Culture | Token | Tag/Formable | Icon |
 | ----- | ----- | ----- | ----- | ----- | ----- |
 | Baltic |  |  | culture_family_baltic | United Baltic Duchy |  |
 |  | Eastern |  | culture_group_baltic_eastern |  |  |
@@ -78,7 +78,7 @@
 |  | Colonial |  | culture_group_baltic_colonial |  |  |
 
 ## Celtic
-| Family | Group | Culture | Token | Tag/Formable | Icon |
+| Culture Family | Culture Group | Culture | Token | Tag/Formable | Icon |
 | ----- | ----- | ----- | ----- | ----- | ----- |
 | Celtic |  |  | culture_family_celtic |  |  |
 |  | Brittanic |  | culture_group_celtic_brittanic |  |  |
@@ -91,7 +91,7 @@
 |  | Colonial |  | culture_group_celtic_colonial |  |  |
 
 ## Basque
-| Family | Group | Culture | Token | Tag/Formable | Icon |
+| Culture Family | Culture Group | Culture | Token | Tag/Formable | Icon |
 | ----- | ----- | ----- | ----- | ----- | ----- |
 | Basque |  |  | culture_family_basque |  |  |
 |  | Basque |  | culture_group_basque_basque |  |  |
@@ -99,13 +99,13 @@
 |  | Colonial |  | culture_group_basque_colonial |  |  |
 
 ## Romance
-| Family | Group | Culture | Token | Tag/Formable | Icon |
+| Culture Family | Culture Group | Culture | Token | Tag/Formable | Icon |
 | ----- | ----- | ----- | ----- | ----- | ----- |
 | Romance |  |  | culture_family_romance |  |  |
 |  | Portuguese |  | culture_group_romance_portuguese |  |  |
 |  |  | Alentejan | culture_alentejan | POR |  |
 |  |  | Azorean | culture_azorean | POR |  |
-|  |  | Beirao* | culture_beirao | POR |  |
+|  |  | Beirao | culture_beirao | POR |  |
 |  |  | Galician | culture_galician | GAL |  |
 |  |  | Nortenho | culture_nortenho | POR |  |
 |  | Spanish |  | culture_group_romance_spanish |  |  |
@@ -120,49 +120,50 @@
 |  |  | Catalan | culture_catalan | CAT |  |
 |  |  | Valencian | culture_valencian | CAT |  |
 |  | French |  | culture_group_romance_french |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
+|  |  | Arpitan | culture_arpitan | RHN |  |
+|  |  | French | culture_francien | FRA |  |
+|  |  | Gascon | culture_gascon | AQU |  |
+|  |  | Lorrain | culture_lorrain | BDY |  |
+|  |  | Norman | culture_norman | NMD |  |
+|  |  | Occitan | culture_occitan | OCC |  |
+|  |  | Picard | culture_picard | NMD |  |
+|  |  | Walloon | culture_walloon | WAL |  |
+|  | Italian |  | culture_group_romance_italian |  |  |
+|  |  | Central Italian | culture_central_italian | PAP |  |
+|  |  | Corsican | culture_corsican | SAR |  |
+|  |  | Dalmatian | culture_dalmatian | LVN |  |
+|  |  | Emilian Romangol | culture_emilian_romangol | MOD |  |
+|  |  | Friulan | culture_friulan | LVN |  |
+|  |  | Ligurian | culture_ligurian | PIE |  |
+|  |  | Lombard | culture_lombard | LVN |  |
+|  |  | Maltese | culture_maltese | MLT |  |
+|  |  | Napolitean | culture_napolitean | NSC |  |
+|  |  | Piedmontese | culture_piedmontese | PIE |  |
+|  |  | Romansh | culture_romansh | TIC |  |
+|  |  | Sardinian | culture_sardinian | SAR |  |
+|  |  | Sicilian | culture_sicilian | NSC |  |
+|  |  | Tuscan | culture_tuscan | TUS |  |
+|  |  | Venetian | culture_venetian | LVN |  |
+|  | Eastern |  | culture_group_romance_eastern |  |  |
+|  |  | Aromanian | culture_aromanian | ROM |  |
+|  |  | Banat | culture_banat | BAN |  |
+|  |  | Bukovinian | culture_bukovinian | GLM |  |
+|  |  | Crisana | culture_crisana | UKR |  |
+|  |  | Dician | culture_dician | ROM |  |
+|  |  | Moldavian | culture_moldavian | MOL |  |
+|  |  | Oltenian | culture_oltenian | ROM |  |
+|  |  | Transylvanian | culture_transylvanian | TRN |  |
+|  |  | Wallachian | culture_wallachian | ROM |  |
+|  | French-Colonial |  | culture_group_romance_french_colonial |  |  |
+|  |  | Acadien | culture_acadien | QBC |  |
+|  |  | Creole | culture_creole | LOU |  |
+|  |  | Originaire | culture_originaire | QBC |  |
+|  |  | Quebecois | culture_quebecois | QBC |  |
+
+##Hellenic
+| Culture Family | Culture Group | Culture | Token | Tag/Formable | Icon |
+| ----- | ----- | ----- | ----- | ----- | ----- |
+| Hellenic |  |  | culture_family_hellenic |  |  |
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
