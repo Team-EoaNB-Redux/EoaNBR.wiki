@@ -8,7 +8,7 @@
 |  | Nordic |  | culture_group_germanic_nordic | Scandanavia |  |
 |  |  | Danish | culture_danish | DEN |  |
 |  |  | Faroese | culture_faroese | ICE |  |
-|  |  | Greenlandic | culture_greenlandic | GRN |  |
+|  |  | Norse Greenlandic | culture_norse_greenlandic | GRN |  |
 |  |  | Icelandic | culture_icelandic | ICE |
 |  |  | Scanian | culture_scanian | SWE |  |
 |  |  | Swedish | culture_swedish | SWE |  |
@@ -49,9 +49,11 @@
 |  |  | Amish | culture_amish | GRL |  |
 |  |  | Baltic-German | culture_baltic_german | PRS |  |
 |  |  | Bukovinian-German | culture_bukovinian_german | GLM |  |
+|  |  | Transylvanian-German | culture_transylvanian_german | TRN |  |
 |  |  | Crimean-German | culture_crimean_german | UKR |  |
 |  |  | Volga-German | culture_volga_german | SMA |  |
 |  | Brittanic Colonial |  | culture_group_germanic_brittanic_colonial |  |  |
+|  |  | Appalachian | culture_appalachian | WVG |  |
 |  |  | Australian | culture_australian | AST |  |
 |  |  | Californian | culture_californian | CAL |  |
 |  |  | Canadian | culture_canadian | CAN |  |
@@ -65,7 +67,7 @@
 |  |  | Utahn | culture_utahn | UTA |  |
 |  |  | Yankee | culture_yankee | USA |  |
 |  | Other Colonial |  | culture_group_germanic_other_colonial  |  |  |
-|  |  | Afrikaan | culture_afrikaan | TRV |  |
+|  |  | Afrikaans | culture_afrikaans | TRV |  |
 |  |  | Batavian | culture_batavian | INS |  |
 
 ## Baltic
@@ -85,7 +87,7 @@
 |  |  | Breton | culture_breton | BRI |  |
 |  |  | Cornish | culture_cornish | WLS |  |
 |  |  | Gaelic Irish | culture_gaelic_irish | IRE |  |
-|  |  | Gaelic Scottish | culture_gaelic_scottish | WLS |  |
+|  |  | Gaelic Scot | culture_gaelic_scot | WLS |  |
 |  |  | Manx | culture_manx | WLS |  |
 |  |  | Welsh | culture_welsh | WLS |  |
 |  | Colonial |  | culture_group_celtic_colonial |  |  |
@@ -95,7 +97,7 @@
 | ----- | ----- | ----- | ----- | ----- | ----- |
 | Basque |  |  | culture_family_basque |  |  |
 |  | Basque |  | culture_group_basque_basque |  |  |
-|  |  | basque | culture_basque | BAS |  |
+|  |  | Basque | culture_basque | BAS |  |
 |  | Colonial |  | culture_group_basque_colonial |  |  |
 
 ## Romance
@@ -113,7 +115,7 @@
 |  |  | Andorran | culture_andorran | ADR |  |
 |  |  | Aragonese | culture_aragonese | CAT |  |
 |  |  | Asturian | culture_asturian | ASR |  |
-|  |  | Baleric | culture_baleric | CAT |  |
+|  |  | Balearic | culture_balearic | CAT |  |
 |  |  | Canarian | culture_canarian | ADU |  |
 |  |  | Cantabrian | culture_cantabrian | ASR |  |
 |  |  | Castillian | culture_castillian | SPR |  |
@@ -154,6 +156,15 @@
 |  |  | Oltenian | culture_oltenian | ROM |  |
 |  |  | Transylvanian | culture_transylvanian | TRN |  |
 |  |  | Wallachian | culture_wallachian | ROM |  |
+|  | Spanish-Colonial |  | culture_group_romance_spanish_colonial |  |  |
+|  |  | Amazonic | culture_amazonic |  |  |
+|  |  | Caipira | culture_caipira |  |  |
+|  |  | Fluminense | culture_fluminense |  |  |
+|  |  | Gaucho | culture_gaucho |  |  |
+|  |  | Mineiro | culture_mineiro |  |  |
+|  |  | Nordestino | culture_nordestino |  |  |
+|  |  | Sulista | culture_sulista |  |  |
+|  |  | Bolivian | culture_bolivian |  |  |
 |  | French-Colonial |  | culture_group_romance_french_colonial |  |  |
 |  |  | Acadien | culture_acadien | QBC |  |
 |  |  | Creole | culture_creole | LOU |  |
@@ -164,20 +175,21 @@
 | Culture Family | Culture Group | Culture | Token | Tag/Formable | Icon |
 | ----- | ----- | ----- | ----- | ----- | ----- |
 | Hellenic |  |  | culture_family_hellenic |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
+|  | Ionic Attic |  | culture_group_hellenic_ionic_attic |  |  |
+|  |  | Arvanite | culture_arvanite | GRE |  |
+|  |  | Calabrian | culture_calabrian | CET |  |
+|  |  | Cappadocian | culture_cappadocian | GRE |  |
+|  |  | Cretan | culture_cretan | CET |  |
+|  |  | Cypriot | culture_cypriot | CYP |  |
+|  |  | Greek | culture_greek | GRE |  |
+|  |  | Macedonian | culture_macedonian | GRE |  |
+|  |  | Pomak | culture_pomak | GRE |  |
+|  |  | Pontic | culture_pontic | GRE |  |
+|  | Colonial |  | culture_group_hellenic_colonial  |  |  |
+
+## Illyrian
+| Culture Family | Culture Group | Culture | Token | Tag/Formable | Icon |
+| ----- | ----- | ----- | ----- | ----- | ----- |
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
