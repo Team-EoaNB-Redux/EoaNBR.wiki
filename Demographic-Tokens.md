@@ -255,6 +255,38 @@
 |  | Finnic |  | culture_group_uralic_finnic |  |  |
 |  |  | Estonian | culture_estonian | EST |  |
 |  |  | Finnish | culture_finnish | FIN |  |
+|  |  | Karelian | culture_karelian | KRE |  |
+|  |  | Ingrian | culture_ingrian | ING |  |
+|  |  | Sami | culture_sami | ING |  |
+|  |  | Vep | culture_vep | KRE |  |
+|  | Ugric |  | culture_group_uralic_finnic |  |  |
+|  |  | Magyar | culture_magyar | HUN |  |
+|  |  | Szekelys | culture_szekelys | HUN |  |
+|  |  | Khanti | culture_khanti | UCT |  |
+|  | Permic |  | culture_group_uralic_permic |  |  |
+|  |  | Komi | culture_komi | UCT |  |
+|  |  | Mari | culture_mari | UCT |  |
+|  |  | Mordvin | culture_mordvin | UCT |  |
+|  |  | Nenet | culture_nenet | UCT |  |
+|  |  | Udmurt | culture_udmurt | UCT |  |
+|  | Colonial Uralic |  | culture_group_uralic_colonial |  |  |
+
+## Caucasian
+| Culture Family | Culture Group | Culture | Token | Tag/Formable | Icon |
+| ----- | ----- | ----- | ----- | ----- | ----- |
+| Caucasian |  |  | culture_family_caucasian |  |  |
+|  | Northern Caucasian |  | culture_group_caucasian_northern |  |  |
+|  |  | Abkhaz | culture_abkhaz | ABK |  |
+|  |  | Adygey | culture_adygey | UCT |  |
+|  |  | Circassian | culture_circassian | CIR |  |
+|  |  | Kabardin | culture_kabardin | UCT |  |
+
+## Armenic
+| Culture Family | Culture Group | Culture | Token | Tag/Formable | Icon |
+| ----- | ----- | ----- | ----- | ----- | ----- |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
