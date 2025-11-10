@@ -251,10 +251,10 @@
 ## Uralic
 | Culture Family | Culture Group | Culture | Token | Tag/Formable | Icon |
 | ----- | ----- | ----- | ----- | ----- | ----- |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
+| Uralic |  |  | culture_family_uralic |  |  |
+|  | Finnic |  | culture_group_uralic_finnic |  |  |
+|  |  | Estonian | culture_estonian | EST |  |
+|  |  | Finnish | culture_finnish | FIN |  |
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
