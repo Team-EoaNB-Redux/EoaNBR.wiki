@@ -280,10 +280,46 @@
 |  |  | Adygey | culture_adygey | UCT |  |
 |  |  | Circassian | culture_circassian | CIR |  |
 |  |  | Kabardin | culture_kabardin | UCT |  |
+|  | Southern Caucasian |  | culture_group_caucasian_southern |  |  |
+|  |  | Balian | culture_balian | GEO |  |
+|  |  | Kartvelian | culture_kartvelian | GEO |  |
+|  |  | Laz | culture_laz | GEO |  |
+|  |  | Mingrelian | culture_mingrelian | UCT |  |
+|  | Eastern Caucasian |  | culture_group_caucasian_eastern |  |  |
+|  |  | Avar | culture_avar | UCT |  |
+|  |  | Chechen | culture_chechen | UCT |  |
+|  |  | Dargin | culture_dargin | DAR |  |
+|  |  | Lak | culture_lak | UCT |  |
+|  |  | Lezgin | culture_lezgin | UCT |  |
+|  | Colonial Caucasian |  | culture_group_caucasian_colonial |  |  |
 
 ## Armenic
 | Culture Family | Culture Group | Culture | Token | Tag/Formable | Icon |
 | ----- | ----- | ----- | ----- | ----- | ----- |
+| Armenic |  |  | culture_family_armenic |  |  |
+|  | Armenic |  | culture_group_armenic_armenic |  |  |
+|  |  | Armenian | culture_armenian | ARM |  |
+|  |  | Hemshin | culture_hemshin | ARM |  |
+|  | Colonial Armenic |  | culture_group_armenic_colonial |  |  |
+
+## Iranian
+| Culture Family | Culture Group | Culture | Token | Tag/Formable | Icon |
+| ----- | ----- | ----- | ----- | ----- | ----- |
+| Iranian |  |  | culture_family_iranian |  |  |
+|  | Western Iranian |  | culture_group_iranian_western |  |  |
+|  |  | Afghan | culture_afghan | AFG |  |
+|  |  | Balouchi | culture_balouchi | KLT |  |
+|  |  | Behdini | culture_behdini | KUR |  |
+|  |  | Gilaki | culture_gilaki | UCT |  |
+|  |  | Kurmanji | culture_kurmanji | KUR |  |
+|  |  | Mazandeurani | culture_mazandeurani | UCT |  |
+|  |  | Pahlewani | culture_pahlewani | KUR |  |
+|  |  | Raji | culture_raji | UCT |  |
+|  |  | Sorani | culture_sorani | KUR |  |
+|  |  | Zazaki | culture_zazaki | KUR |  |
+|  | Central Iranian |  | culture_group_iranian_central |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
